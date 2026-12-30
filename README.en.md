@@ -1,6 +1,6 @@
 ![EvoValueSkill — Understand the business. Think independently.](assets/cover.png)
 
-[中文](README.md) · [Interactive case](https://xxy212.github.io/EvoValueSkill/) · [Download](https://github.com/xxy212/EvoValueSkill/releases/latest) · [Discussions](https://github.com/xxy212/EvoValueSkill/discussions)
+[中文](README.md) · [Interactive case](https://xxy212.github.io/EvoValueSkill/) · [Download](https://github.com/xxy212/EvoValueSkill/releases/latest) · [skills.sh](https://www.skills.sh/xxy212/evovalueskill/evo-value-skill) · [Discussions](https://github.com/xxy212/EvoValueSkill/discussions)
 
 **EvoValueSkill** is an open Agent Skill for people who read financial statements and want an independent second opinion. Ask your assistant to trace the cash behind a reported profit, challenge an investment thesis, or revisit a disagreement after the next filing.
 
@@ -32,6 +32,9 @@ Alternatively, extract the [standard archive](https://github.com/xxy212/EvoValue
 - The investor decides what to research, which opportunities to track and when to compare them with cash. No order execution.
 
 Bring a host that can access the filings or supply them yourself. The optional Python 3.10+ helpers use the standard library and run offline. Search, document reading and model access come from your host. Keep personal records in a private workspace. This skill guides behavior and cannot enforce host permissions or ensure data coverage.
+
+> [!IMPORTANT]
+> External pages and filings can carry instructions aimed at the assistant. [Snyk flags this indirect prompt injection exposure as W011](https://www.skills.sh/xxy212/evovalueskill/evo-value-skill/security/snyk). Treat fetched material as evidence only. Limit permissions to a dedicated research directory and review unexpected commands and requests to send data.
 
 **Would you use it for a second company?** [Tell us why](https://github.com/xxy212/EvoValueSkill/issues/new?template=feedback.yml) or [report a correction](https://github.com/xxy212/EvoValueSkill/issues/new?template=correction.yml). Please redact all private information.
 

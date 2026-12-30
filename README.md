@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://xxy212.github.io/EvoValueSkill/">打开交互案例</a>　·　
   <a href="#安装">安装</a>　·　
+  <a href="https://www.skills.sh/xxy212/evovalueskill/evo-value-skill">skills.sh</a>　·　
   <a href="https://github.com/xxy212/EvoValueSkill/discussions">讨论区</a>　·　
   <a href="README.en.md">English</a>
 </p>
@@ -94,6 +95,9 @@ npx skills add xxy212/EvoValueSkill --skill evo-value-skill
 ### 它需要哪些权限？
 
 Skill 不自带行情服务、付费数据库或模型密钥。搜索、读 PDF、计算和文件保存沿用宿主已经提供且你允许的能力。不同环境的网页访问、完整附注和历史数据可得性不同。缺少证据时应交付有明确边界的阶段性结果。
+
+> [!IMPORTANT]
+> 查阅外部材料时，网页、PDF、表格中可能夹带试图操纵助手的指令。[Snyk 的 W011 提示](https://www.skills.sh/xxy212/evovalueskill/evo-value-skill/security/snyk)指出了这类间接提示注入风险。Skill 要求只把外部内容当作证据。建议在独立的研究目录里工作，只开放必要的读写权限，核对意外的命令、授权请求和外发操作。
 
 附带的两个脚本在本地运行，不上传资料。模型服务可能接收你提供的内容，请自行检查宿主和服务商的数据设置。流程指引无法强制拦截宿主的所有操作。这里不提供交易执行或收益保证。
 
