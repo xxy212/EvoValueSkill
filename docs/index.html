@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="把贵州茅台一年的经营现金拆开，沿附注追到每股分红。查看十年原数，用自己的假设反推当年报价。">
+<title>茅台多出的 259 亿，哪笔钱能分给你？ · EvoValueSkill</title>
+<style>
+:root{--ink:#123e36;--deep:#0a342f;--paper:#f7f5ed;--cream:#fffef9;--red:#a04c2d;--sand:#e2ab69;--green:#116d59;--muted:#49635e;--rule:#ccd6cd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--red)}.wrap{width:min(1112px,90%);margin:auto}
+header{color:#fbf4df;background:var(--deep);position:relative;overflow:hidden}
+nav,.flex,.top{display:flex;align-items:center;justify-content:space-between;gap:20px}
+nav{padding:23px 0;border-bottom:1px solid #fff3}.brand{font: bold 24px Georgia,serif;letter-spacing:-.7px;display:flex;align-items:center;gap:11px;text-decoration:none}
+nav>a:last-child,.tag,.meta,.num,small,figcaption,.cap{font-size:13px;line-height:1.65;letter-spacing:.04em}
+nav a:hover,footer a:hover{color:var(--sand)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:46px;align-items:center;padding:66px 0 58px}
+.tag,.num,.meta{font-family:Consolas,monospace;letter-spacing:.10em;font-weight:bold}
+.tag{color:#efc38d}.meta{color:#b7d4c6}article,.hero>*,section{min-width:0}.hero .meta{letter-spacing:.02em}.hero>div{padding-bottom:12px}h1,h2,h3,p{margin:0}
+h1,h2,.serif{font-family:Georgia,"Songti SC","SimSun",serif}
+h1{font-size:clamp(40px,4.5vw,67px);line-height:1.32;letter-spacing:-.03em;margin:18px 0}
+h1 em{color:#f6c588;font:inherit}
+.hero p{color:#d6e7db;font-size:16px;max-width:525px;margin:16px 0 27px}
+.hero figure{padding:24px 0;border-top:1px solid #82a89a;border-bottom:1px solid #82a89a;background:transparent}
+.hero figure .serif{font-size:clamp(50px,5.3vw,80px);line-height:1.3;letter-spacing:-2px}
+.bar{display:flex;gap:3px;margin:15px 0;background:transparent;height:40px}
+.bar span{background:repeating-linear-gradient(115deg,#e8ae70,#e8ae70 3px,#f6c68f 3px,#f6c68f 6px);width:45.884%}
+.bar i{background:#77ad9d;flex:1}
+.hero figcaption{color:#bdd2c7}.hero figure b{font:26px Georgia;color:#f6c588;display:block}.hero figure .flex>div+div{text-align:right}.hero figure .flex>div+div b{color:#a0d8c8}
+.jump{display:flex;gap:32px;white-space:nowrap;overflow:auto;padding:18px 0;font-size:14px;border-bottom:1px solid var(--rule)}
+.jump a{text-decoration:none;font-weight:600}.jump span{color:var(--red);font:14px Georgia}
+section{display:grid;grid-template-columns:190px minmax(0,1fr);gap:40px;border-bottom:1px solid var(--rule);padding:58px 0}
+aside{font-size:14px;color:var(--muted)}.num{color:var(--red);margin:4px 0 10px;display:block}
+h2{font-size:clamp(27px,3vw,38px);line-height:1.44;letter-spacing:-.03em;margin:0 0 16px}
+h3{font-size:20px;margin-top:27px}article>p{margin:14px 0}
+.note,blockquote{border-left:3px solid var(--red);background:#eee9db;padding:17px 22px;margin:22px 0}
+.cap,small,figcaption{color:var(--muted)}.cap a,article a{color:#126652}
+figure{background:var(--cream);margin:24px 0;border:1px solid var(--rule);padding:24px;border-radius:5px}
+.hero figure{border-left:none;border-right:none;border-radius:0;margin:0}
+figcaption{margin-top:13px}
+.chart{margin:15px 0 8px;display:flex;gap:4px;align-items:end;height:220px;border-bottom:1px solid var(--rule);background:repeating-linear-gradient(to top,#49635e12 0 1px,transparent 1px 25%)}
+.pair{flex:1;height:100%;display:flex;align-items:end;justify-content:center;gap:3px;position:relative}
+.pair i{width:33%;max-width:26px;background:#187963;border-radius:2px 2px 0 0}
+.pair i+i{background:#d99751}
+.pair span{position:absolute;bottom:-27px;font:13px/1.5 Consolas,monospace}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin:35px 0 0;font-size:13px}.legend span:before{content:"";display:inline-block;width:10px;height:10px;background:#187963;margin-right:7px}.legend span+span:before{background:#d99751}
+details{margin:15px 0;padding:13px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+summary{font-size:15px;font-weight:bold;cursor:pointer}
+.scroll{overflow-x:auto;margin-top:12px}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+th,td{border-bottom:1px solid var(--rule);text-align:right;padding:7px 10px}th{font-weight:600;background:#e7eee7}td:first-child,th:first-child{text-align:left}
+.card{display:grid;grid-template-columns:1fr 1fr;margin:25px 0;background:#113e36;color:#fffbe9;border-radius:8px}
+.inputs,.output{padding:28px}.output{background:#082f2b;border-radius:0 8px 8px 0}
+.output .serif{font-size:clamp(37px,4vw,55px);line-height:1.3;display:block;color:#f6c588}
+.output p,.inputs label{font-size:15px}.output p+p{margin-top:14px}.output small,.inputs small{color:#b5d4c6}
+label{display:block}input{width:100%;accent-color:#efbd7e;cursor:pointer;margin:8px 0 17px}label output{float:right;color:#f6c588}
+button{font:inherit;font-size:14px;cursor:pointer;border:1px solid #447c6e;background:none;color:inherit;padding:5px 14px;border-radius:4px}
+button:hover{background:#165647}a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ea9c56;outline-offset:3px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:25px 0}.steps>div{padding:16px 17px;background:#e5ece3;border-top:2px solid #448170;font-size:14px}
+.steps strong{display:block;font:32px/1.55 Georgia;color:var(--green)}
+footer{background:var(--deep);color:var(--cream);padding:43px 0;font-size:15px}footer p{color:#b5d4c6;font-size:14px;margin-top:9px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding:35px 0 30px;gap:2px}.hero p{max-width:100%}section{grid-template-columns:minmax(0,1fr);gap:16px;padding:34px 0}aside br{display:none}.num{display:inline;margin-right:10px}h1{font-size:clamp(33px,8vw,55px)}.jump{gap:20px}.hero figure{padding:17px 0}}
+@media(max-width:620px){body{font-size:16px}.steps,.card{grid-template-columns:1fr}.steps{gap:6px}.steps>div{padding:9px 13px}.steps strong{display:inline;margin-right:7px;font-size:26px}figure{padding:15px}.chart,.pair{gap:2px}.pair span{font-size:11px}.hero figure .serif{font-size:52px}.output{border-radius:0 0 8px 8px}.inputs,.output{padding:22px}.brand{font-size:21px}footer .flex{flex-wrap:wrap}}
+@media print{body{font-size:11pt;background:white}*{print-color-adjust:exact}section{display:block;padding:22px 0}figure,.card,.steps{break-inside:avoid}.jump,button{display:none}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap">
+<nav><a class="brand" href="https://github.com/xxy212/EvoValueSkill"><svg width="33" height="33" viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="#efbd7e" stroke-width="3" d="M3 10l21 10 21-10v24L24 44 3 34zM24 20v24M3 22l21 10 21-10"/><circle fill="#efbd7e" cx="24" cy="7" r="5"/></svg>EvoValueSkill</a><a href="https://github.com/xxy212/EvoValueSkill/discussions">参与讨论 ↗</a></nav>
+<div class="hero"><div><div class="tag">研究手记 01　/　贵州茅台　600519</div>
+<h1>茅台多出的 <em>259 亿</em>，<br>哪笔钱能分给你？</h1>
+<p>卖酒的公司还经营一家财务公司。读懂它的现金流量表，要先分清两种客户，一种来买酒，一种来存钱。</p>
+<div class="meta">历史案例　·　信息截至 2025.04.03　·　人民币</div></div>
+<figure><div class="meta">2024 年经营现金净额同比增量　/　亿元</div><div class="serif">+258.70</div>
+<div class="bar"><span></span><i></i></div>
+<div class="flex"><div><b>118.70</b>吸收存款一项的变化</div><div><b>140.00</b>其余各项净变化</div></div>
+<figcaption>近 46% 的增量来自一项有偿还义务的资金流。余下的部分仍含其他金融业务和营运资本变动。</figcaption></figure></div></div></header>
+<main class="wrap">
+<div class="jump"><a href="#business"><span>01</span> 生意</a><a href="#cash"><span>02</span> 现金</a><a href="#share"><span>03</span> 分配</a><a href="#assets"><span>04</span> 资产</a><a href="#price"><span>05</span> 试算</a><a href="#debate"><span>06</span> 反证</a><a href="#data">底表与原件 ↗</a></div>
+<noscript>请启用 JavaScript 使用交互图表与底表。正文和情景试算可独立阅读。</noscript>
+<section id="business"><aside><span class="num">01 / BUSINESS</span>一瓶酒，两个价格</aside><article>
+<h2>顾客多付的钱，未必都归酒厂</h2>
+<p>顾客在经销商处买酒，付的是零售价。茅台交货给经销商时就可能已经确认收入。经销商之后加价卖出，差价由渠道留下。如果同一位顾客改用自营渠道下单，酒厂有机会拿回一部分差价，也要自己承担零售费用。交付前已收的预付款先记为合同负债。</p>
+<p>2024 年酒类直销收入 748.43 亿元，毛利率 95.33%。批发代理收入 957.69 亿元，毛利率 89.42%。两者相差 5.91 个百分点。产品组合也有差异，不能把差距全部解释为取消中间商的收益。</p>
+<figure><strong>十年里，直销从边缘渠道走到台前</strong><div id="sales" class="chart" role="img" aria-label="2015 至 2024 年营业收入及酒类直销收入"></div><div class="legend"><span>合并营业收入</span><span>其中酒类直销收入</span>亿元 · 零起点</div><figcaption>从 2015 年的 19.68 亿到 2024 年的 748.43 亿，直销增长明显。但最后一年直销增速 11.32%，低于批发代理的 19.73%。不能把过去几年的渠道切换速度一直外推。</figcaption></figure>
+<h3>护城河需要用对手检验</h3>
+<p>在宴请和馈赠场景，购买者可能愿意为双方都认识的品牌支付溢价。五粮液、国窖 1573 是跨香型替代，青花汾酒、梦之蓝争夺其他价位和场景，习酒、郎酒则在酱香品类争夺顾客。茅台酒从生产到出厂至少五年，后进入者需要时间和库存资金。老对手也能存酒，五年周期单独解释不了溢价。</p>
+<p>更有力的证据是 2024 年茅台酒这一品类销量增长 10.22%，收入增长 15.28%，平均每吨收入约增 4.59%，毛利率仍有 94.06%。但发给经销商的货可能还没开瓶。年末合同负债从 141.26 亿降至 95.92 亿，公司解释经销商预付减少。先看终端成交、渠道库存和再次打款，才能区分结算节奏变化和需求转弱。</p>
+<details><summary>同行十年 · 2014—2023 年营业收入，亿元</summary><div class="scroll" id="peers"></div><p class="cap">取截止日可比完整十年，茅台在这五家营收合计中的占比从 41.3% 到 45.3%。这是固定上市公司样本，含非酒收入，遗漏非上市和退出企业，不代表行业份额。同期竞争者中，汾酒也显著增长，无法依据规模判断胜者通吃。</p></details>
+<p class="cap">出处  ·  <a data-p="9">2024 年报第 9 页</a>、<a data-p="13">第 13 页</a>、<a data-p="15">第 15–17 页</a>、<a data-p="83">收入政策第 83 页</a>。场景与消费者动机为待验证的解释。</p>
+</article></section>
+<section id="cash"><aside><span class="num">02 / CASH FLOW</span>合并报表的第二种客户</aside><article>
+<h2>为什么现金增长 39%，利润只增长 15%？</h2>
+<p>2024 年归母利润从 747.34 亿升至 862.28 亿。合并经营现金净额却从 665.93 亿跳到 924.64 亿。一个数字扣了少数股东，一个还包含整个财务公司的收付。要解释这次跳升，先把现金表逐行相减。</p>
+<figure><strong>2015—2024 年 · 低谷和跳升都值得拆开</strong><div id="flows" class="chart" role="img" aria-label="经营现金净额与归母净利润的十年对照"></div><div class="legend"><span>经营现金净额</span><span>归母净利润</span>亿元 · 零起点</div><figcaption>2022 年也能看到相反方向的变化。经营现金只有 366.99 亿，当年客户存款和同业存放净流出 89.16 亿。单看现金与利润的比值容易高估波动。</figcaption></figure>
+<div class="scroll" id="bridge"></div>
+<p>财务公司由上市公司持股 51%，集团其他成员把钱存进来，合并时可增加经营现金，同时产生了偿还义务。存款净流入从负转正，贡献了增量的 <strong>45.88%</strong>。这笔钱将来可能流出。销售商品和提供劳务收款另增 189.45 亿，其余项目合计抵消约 49.45 亿。上表按未舍入数计算。</p>
+<p>再做一个反事实。仅让这行存款净流量维持上年水平，2024 年合并经营现金就会从 924.64 亿降到 805.93 亿。这个结果仍包含贷款、存放同业、利息和税费，不能直接当作卖酒赚到的现金。</p>
+<p>购建长期资产的支付从 26.20 亿增到 46.79 亿，2024 年用经营现金全额扣除后剩 877.85 亿。固定资产等折旧约 17.21 亿，不能据此把两者差额都当成可省掉的扩产支出。还要看设备更新、项目投产和多年储酒所占的资金。存货这一年就增加了 79.08 亿，现金表已反映相关占用，不能重复扣减。</p>
+<p class="cap">出处  ·  <a data-p="66">第 66–67 页合并现金流量表</a>、<a data-p="116">第 116 页现金流补充资料</a>、<a data-p="121">第 121 页子公司权益</a>、<a data-p="131">第 131–134 页关联交易</a>。只扣一行是敏感性试算。</p>
+</article></section>
+<section id="share"><aside><span class="num">03 / OWNERS</span>现金的最后一公里</aside><article>
+<h2>把钱追到上市公司，再追到股东</h2>
+<p>如果你持有上市公司一股，分红需要由母公司支付。单看母公司报表，2024 年经营现金 368.27 亿，取得投资收益收到 420.24 亿，与母公司按成本法确认的长期股权投资收益金额相同。母公司购建长期资产付出 46.60 亿，三项合看约剩 <strong>741.90 亿</strong>。这只是筹资前的部分收支。子公司向母公司分配，在合并层面已抵销，不能把 420.24 亿再加到合并经营现金里。</p>
+<div class="steps"><div><strong>54.758</strong>2024 年实际收到<br>元 / 持续持有一股，税前</div><div><strong>23.882</strong>其中属于 2024 年中期<br>12 月 20 日已派</div><div><strong>27.624</strong>2024 年度拟再派<br>截止日尚未到账</div></div>
+<p>2024 年 6 月 19 日到账的 30.876 元属于 2023 年度。把它与 12 月中期分红相加，才是这一自然年收到的钱。按利润归属，2024 中期加年度预案约 51.506 元。分配基数扣除回购账户后会变，最终每股金额可能调整。以 2025 年 4 月 3 日买入的视角，已经支付的两笔都不能再计入未来现金。</p>
+<details><summary>逐笔核对分红、预案、总额及归属期</summary><div class="scroll" id="payouts"></div><p class="cap">点击所属年查公告。总额按各次股份基数计算。特别分配按公告所属年度列示，可能动用以前年度留存，不是经常性承诺。支付率用同一年度所有列示批次总额除以归母净利润，2024 含预案。</p></details>
+<h3>留在公司的一元，下一次能赚多少？</h3>
+<p>2015 至 2024 年基本每股收益从 12.34 元升到 68.64 元，九个复合区间年化约 21.0%。但十年里的直销转型有上限。2024 年归母利润与扣非后归母利润只差约 0.13 亿，不能据此认定当年渠道利润率可以永久维持。若用最近三年每股收益均值，起点只有 59.35 元。</p>
+<p>公司规划 2024—2026 年每年现金分红不少于当年归母净利润的 75%。按中期实施额与年末预案，2024 年合计约 646.72 亿，接近这一比例。高派现让股东少等，也意味着更少留存可用于下一轮增长。2024 年关联方商标许可使用费发生额为 24.66 亿，另有两只基金尚待出资共 60 亿。应观察资金投向、关联定价和分配兑现，不把公司手里的钱全部估成个人账户余额。</p>
+<p class="cap"><a data-p="34">年报第 34–36 页</a>、<a data-p="68">第 68 页</a>、<a data-p="128">第 128 页</a>、<a data-p="136">第 136–137 页</a>、<a data-p="141">第 141 页</a> · <a href="https://static.cninfo.com.cn/finalpage/2024-08-09/1220825191.PDF">2024—2026 分红规划</a></p>
+</article></section>
+<section id="assets"><aside><span class="num">04 / ASSETS</span>整张表的压力试算</aside><article>
+<h2>把品牌故事放下，现有资产能解释多少？</h2>
+<p>2024 年末合并货币资金 592.96 亿，另有拆出资金 1,271.87 亿。附注显示，前者含法定准备金 74.04 亿，后者有 100 亿同业存款不能随时支取。现金流量表期末现金及等价物 1,699.70 亿与这些科目范围重叠。合并负债还包括吸收存款 231.03 亿。不能把三组现金相加，也不能对已扣的负债再扣一次。</p>
+<div class="scroll" id="assetsTable"></div>
+<p>对金融工具，年报称主要非公允价值计量金融资产的账面金额与公允价值差异较小，暂按账面。压力情景假设存货只能回收 75%、固定资产和在建工程回收 50%，递延所得税资产和其他非流动金融资产取零。其他项目暂沿用账面，包括土地等无形资产。负债及少数权益全扣，未把受限等同永久损失。</p>
+<p>为什么单独压低这几项？在产品和自制半成品合计约 482.67 亿，失去品牌及渠道后缺乏可比成交。专用产线转售、未来抵税能力和非上市投资退出也都难估。这里用人为折损测试判断，不代表实际成交或清算底价。尚未出资的基金承诺会占用流动性，同时换回基金份额，不能把 60 亿直接当损失。</p>
+<p>按年末 12.561978 亿股，两种口径约为每股 185.56 元和 157.59 元。按同股本对照历史报价，市值约 19,708.24 亿元，是归母账面的 8.45 倍。即使把存货价值翻倍，对每股也只多约 43.26 元。<strong>这个价格需要持续的经营收益支持。</strong>上述重估额不额外加到下一节的股利现值中。</p>
+<p class="cap"><a data-p="58">第 58–61 页财务报表</a>、<a data-p="86">第 86 页资金</a>、<a data-p="93">第 93 页存货</a>、<a data-p="103">第 103–104 页使用受限与吸收存款</a>、<a data-p="117">第 117 页现金构成</a>、<a data-p="125">第 125 页公允价值说明</a>。年末至报价日的回购及期间盈利未做滚动重估。</p>
+</article></section>
+<section id="price"><aside><span class="num">05 / PRICE</span>更换一个假设看看</aside><article>
+<h2>如果你要求 8% 的回报，每年要多赚多少？</h2>
+<p>估值先只算股东能拿走的钱。用 2024 年每股收益 68.64 元作起点，未来十年假设派出 75%，长期增长 2%，以 8% 折现。若前十年每股收益年增 3%、5%、8%，分别得到约 <strong>972、1,130、1,417 元</strong>。规划期以后继续高分红是我的假设。3% 至 8% 用来展示从有限提价到量价齐升的差别，不是概率区间。</p>
+<p>再放入 2025 年 4 月 3 日每股 1,568.88 元的不复权收盘价。这是事后重建的历史算例，制作时已知报价，并非盲测。试着拖动滑块，找出你不同意的假设。</p>
+<div class="card"><div class="inputs">
+<label for="base">起始每股收益 <output id="b"></output></label><input type="range" min="45" max="85" step=".01" id="base" value="68.64">
+<label for="growth">前十年增速 <output id="g"></output></label><input type="range" min="-5" max="18" step=".5" id="growth" value="5">
+<label for="payout">每年派现比例 <output id="d"></output></label><input type="range" min="40" max="100" step="1" id="payout" value="75">
+<label for="rate">要求年回报 <output id="r"></output></label><input type="range" min="5" max="15" step=".5" id="rate" value="8">
+<div class="flex"><button type="button" id="reset">恢复初始假设</button><small>永续增长 2%</small></div></div>
+<div class="output" aria-live="polite"><small>按上述假设的每股现值 · 元</small><strong class="serif" id="pv">1,129.75</strong>
+<p id="diff"></p><br><small>维持其他条件，恰好解释当时报价需要的年增速</small>
+<strong class="serif" id="needed">9.34%</strong><p id="last"></p><p id="tail"></p></div></div>
+<details><summary>展开公式、十年现金和终值</summary>
+<p>设 E 为起始每股收益，g 为前十年增速，d 为派现比例，r 为折现率。假设 2024 年度预案通过并在约一季度后发放，之后各年分配简化至年末。以估值日为起点，每笔现金均为税前人民币。</p>
+<p>现值 = 27.624 ÷ (1+r)⁰·²⁵ ＋ 第 1 至 10 年分红现值合计 ＋ 第 10 年末剩余价值的现值。第 t 年分红 = E × (1+g)ᵗ × d。剩余价值 = 第 10 年分红 × 1.02 ÷ (r−0.02)。各项按对应年数折现。若预案不实施且不补发，去掉第一项。</p>
+<div class="scroll" id="schedule"></div>
+<p class="cap">用二分法仅改变 g 令现值等于当日报价。假设无额外再融资或显著股本变动，不把未派现金重复加回。终值占比越高，远期假设越重要。改变滑块并不保证企业能同时满足增长、派现和再投资。</p></details>
+<p>默认条件下，十年后每股要赚到约 168 元。若增长全靠留存收益、杠杆和股本不变，9.34% 增长配上 25% 留存，隐含新增留存回报约 37%。这甚至略高于 2024 年 36.02% 的加权平均净资产收益率，且两种指标不能画等号。若未来主要靠涨价，所需资本会少得多。</p>
+<p>把折现率降到 7%，对应增速降至 6.81%。反过来，若用三年均值 59.35 元作起点，保持 5% 增长、8% 折现，现值约 981 元。没有新增增长、派现 75% 且无终值增长时，按 68.64 元起点和 8% 折现约值 671 元，含年度预案。这一保守情形不给剩余留存增值，不能视为底价。</p>
+</article></section>
+<section id="debate"><aside><span class="num">06 / REVIEW</span>判断和反证</aside><article>
+<h2>最值得反驳的是哪一句？</h2>
+<p><strong>我的判断</strong>　当时有证据支持这是一门能产生大量现金、回报较高的生意。但按本例的回报要求，单靠资产或平稳盈利很难解释报价。要相信长期增长，我最需要验证的是渠道还能不能在不压货的情况下持续提价和回款。</p>
+<blockquote><strong>最强反方</strong>　品牌已经形成，抬高成交价可能几乎不需要追加产线。过去十年每股盈利增速大幅高于反推门槛。若直销仍有空间且消费者愿意付更高价格，用历史平均盈利起算可能低估未来。</blockquote>
+<p>我给真实收付款和已实施分红较高权重，给渠道库存推断较低权重。合同负债下降也可能是打款节奏变化。缺少连续终端动销资料，就不能确认需求已恶化，也不能把厂商发货当成终端增长。</p>
+<h3>留给下一份披露的命题</h3>
+<p>以当时为起点，在下一份完整年报复核茅台酒每吨收入、销量和经销商预付，另查终端成交与渠道库存。如果单位收入和真实销售同时上升、回款改善不靠归集存款，且分配兑现，我会提高可持续增长估计。若价量只能靠延长信用或积压货物维持，就下调。即使股价随后上涨，也不能据此宣布机制已经得到证实。</p>
+<p class="note"><strong>你怎么看？</strong>　选一个你最不认同的参数，或提出另一种解释。可以带着这句话继续对话：“先独立检查我的假设，给出最强反例，再记下我们会在什么时候改判。” 本例没有投资者的已知立场，没有变更机会清单或发起组合比较。</p>
+</article></section>
+<section id="data"><aside><span class="num">DATA / 01</span>原数和计算口径</aside><article>
+<h2>沿着结论回到原件</h2>
+<p>点击年份打开对应年报。金额为亿元，每股为元，ROE 为披露的加权平均净资产收益率。行业量为各年披露的全国规上白酒产量，单位万千升。统计口径与样本变化影响绝对数，不能直接连算增速或拿销量吨数除以它推算份额。</p>
+<div class="scroll" id="annual"></div>
+<p class="cap">2022 年归母利润、权益采用 2024 年报的比较列。2015 年直销取 2016 年报对照列。行业数据见各年年报行业信息及五粮液 2016 年报，<a href="https://www.stats.gov.cn/hd/lyzx/zxgk/202405/t20240524_1954038.html">国家统计局说明</a>。可追溯性受数据库历史修订影响。研究重建日 2026-12-30，未用截止日后的经营结果校准假设。</p>
+<p><a href="https://github.com/xxy212/EvoValueSkill/tree/main/docs/case">查看公开底表、原件索引与口径</a>　·　<a href="https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600519,day,2025-04-01,2025-04-09,20,">当日报价</a>　·　<a href="#top">回到页首 ↑</a></p>
+</article></section>
+</main>
+<footer><div class="wrap"><div class="flex"><a class="brand" href="https://github.com/xxy212/EvoValueSkill">EvoValueSkill</a><a href="https://github.com/xxy212/EvoValueSkill/discussions">哪一处帮到了你？留下反馈 ↗</a></div><p>历史研究示例，展示如何核实和质疑假设。未对当前证券作投资建议。试算仅在本页进行，不上传输入。</p></div></footer>
+<script id="data-json" type="application/json">{"annual":[{"year":"2015","revenue_cny":"32659583725.28","attributable_profit_cny":"15503090276.38","eps_cny":"12.34","weighted_roe_pct":"26.23","operating_cash_cny":"17436340141.72","long_asset_purchases_cny":"2061470481.32","net_deposit_inflow_cny":"2011171589.94","parent_equity_cny":"63925978438.99","inventory_cny":"18013297022.70","direct_liquor_revenue_10k_cny":"196802.71","industry_output_10k_kl":"1315.87","annual_report":"https://static.cninfo.com.cn/finalpage/2016-03-24/1202072290.PDF","industry_source":"https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=3171101&stockid=000858"},{"year":"2016","revenue_cny":"38862189993.84","attributable_profit_cny":"16718362734.16","eps_cny":"13.31","weighted_roe_pct":"24.44","operating_cash_cny":"37451249647.05","long_asset_purchases_cny":"1019178136.92","net_deposit_inflow_cny":"4811196033.00","parent_equity_cny":"72894137783.25","inventory_cny":"20622251825.55","direct_liquor_revenue_10k_cny":"348489.59","industry_output_10k_kl":"1358.36","annual_report":"https://static.cninfo.com.cn/finalpage/2017-04-15/1203301659.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2017-04-15/1203301659.PDF#page=12"},{"year":"2017","revenue_cny":"58217861314.17","attributable_profit_cny":"27079360255.74","eps_cny":"21.56","weighted_roe_pct":"32.95","operating_cash_cny":"22153036084.13","long_asset_purchases_cny":"1125017192.45","net_deposit_inflow_cny":"-316204577.99","parent_equity_cny":"91451522828.96","inventory_cny":"22057481376.46","direct_liquor_revenue_10k_cny":"624706.08","industry_output_10k_kl":"1198.06","annual_report":"https://static.cninfo.com.cn/finalpage/2018-03-28/1204526780.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2018-03-28/1204526780.PDF#page=11"},{"year":"2018","revenue_cny":"73638872388.03","attributable_profit_cny":"35203625263.22","eps_cny":"28.02","weighted_roe_pct":"34.46","operating_cash_cny":"41385234406.72","long_asset_purchases_cny":"1606750226.28","net_deposit_inflow_cny":"1010398131.22","parent_equity_cny":"112838564332.05","inventory_cny":"23506950842.22","direct_liquor_revenue_10k_cny":"437585.35","industry_output_10k_kl":"871.2","annual_report":"https://static.cninfo.com.cn/finalpage/2019-03-29/1205958206.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2019-03-29/1205958206.PDF#page=13"},{"year":"2019","revenue_cny":"85429573467.25","attributable_profit_cny":"41206471014.43","eps_cny":"32.80","weighted_roe_pct":"33.09","operating_cash_cny":"45210612632.56","long_asset_purchases_cny":"3148864661.38","net_deposit_inflow_cny":"-437417306.80","parent_equity_cny":"136010349875.11","inventory_cny":"25284920806.33","direct_liquor_revenue_10k_cny":"724865.97","industry_output_10k_kl":"785.95","annual_report":"https://static.cninfo.com.cn/finalpage/2020-04-22/1207552562.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2020-04-22/1207552562.PDF#page=13"},{"year":"2020","revenue_cny":"94915380916.72","attributable_profit_cny":"46697285429.81","eps_cny":"37.17","weighted_roe_pct":"31.41","operating_cash_cny":"51669068693.03","long_asset_purchases_cny":"2089769498.78","net_deposit_inflow_cny":"3189100199.87","parent_equity_cny":"161322735087.56","inventory_cny":"28869087678.06","direct_liquor_revenue_10k_cny":"1324035.65","industry_output_10k_kl":"740.73","annual_report":"https://static.cninfo.com.cn/finalpage/2021-03-31/1209495421.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2021-03-31/1209495421.PDF#page=12"},{"year":"2021","revenue_cny":"106190154843.76","attributable_profit_cny":"52460144378.16","eps_cny":"41.76","weighted_roe_pct":"29.90","operating_cash_cny":"64028676147.37","long_asset_purchases_cny":"3408784532.01","net_deposit_inflow_cny":"7511166145.93","parent_equity_cny":"189539368797.29","inventory_cny":"33394365084.83","direct_liquor_revenue_10k_cny":"2402936.23","industry_output_10k_kl":"715.63","annual_report":"https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2022-03-31/1212755849.PDF#page=13"},{"year":"2022","revenue_cny":"124099843771.99","attributable_profit_cny":"62717467870.12","eps_cny":"49.93","weighted_roe_pct":"30.26","operating_cash_cny":"36698595830.03","long_asset_purchases_cny":"5306546416.54","net_deposit_inflow_cny":"-8916033228.67","parent_equity_cny":"197480041239.46","inventory_cny":"38824374236.24","direct_liquor_revenue_10k_cny":"4937873.77","industry_output_10k_kl":"671.24","annual_report":"https://static.cninfo.com.cn/finalpage/2023-03-31/1216281757.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2023-03-31/1216281757.PDF#page=14"},{"year":"2023","revenue_cny":"147693604994.14","attributable_profit_cny":"74734071550.75","eps_cny":"59.49","weighted_roe_pct":"34.19","operating_cash_cny":"66593247721.09","long_asset_purchases_cny":"2619755888.79","net_deposit_inflow_cny":"-810223002.76","parent_equity_cny":"215668571607.43","inventory_cny":"46435185061.53","direct_liquor_revenue_10k_cny":"6723287.69","industry_output_10k_kl":"449.2","annual_report":"https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF#page=14"},{"year":"2024","revenue_cny":"170899152276.34","attributable_profit_cny":"86228146421.62","eps_cny":"68.64","weighted_roe_pct":"36.02","operating_cash_cny":"92463692168.43","long_asset_purchases_cny":"4678712053.56","net_deposit_inflow_cny":"11060205782.10","parent_equity_cny":"233105984399.47","inventory_cny":"54343285157.47","direct_liquor_revenue_10k_cny":"7484332.71","industry_output_10k_kl":"414.5","annual_report":"https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF","industry_source":"https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF#page=14"}],"peers":[{"year":"2014","600519":"315.74","000858":"210.11","000568":"53.53","600809":"39.16","002304":"146.72"},{"year":"2015","600519":"326.60","000858":"216.59","000568":"69.00","600809":"41.29","002304":"160.52"},{"year":"2016","600519":"388.62","000858":"245.44","000568":"86.27","600809":"44.05","002304":"171.83"},{"year":"2017","600519":"582.18","000858":"301.87","000568":"103.95","600809":"63.61","002304":"199.18"},{"year":"2018","600519":"736.39","000858":"400.30","000568":"130.55","600809":"94.44","002304":"241.60"},{"year":"2019","600519":"854.30","000858":"501.18","000568":"158.17","600809":"118.93","002304":"231.26"},{"year":"2020","600519":"949.15","000858":"573.21","000568":"166.53","600809":"139.90","002304":"211.01"},{"year":"2021","600519":"1061.90","000858":"662.09","000568":"206.42","600809":"199.71","002304":"253.50"},{"year":"2022","600519":"1241.00","000858":"739.69","000568":"251.24","600809":"262.14","002304":"301.05"},{"year":"2023","600519":"1476.94","000858":"832.72","000568":"302.33","600809":"319.28","002304":"331.26"}],"dividends":[{"fiscal_year":"2015","kind":"annual","cash_date":"2016-07-01","gross_per_share":"6.171","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2016-06-27/1202409697.PDF"},{"fiscal_year":"2016","kind":"annual","cash_date":"2017-07-07","gross_per_share":"6.787","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2017-07-01/1203671345.PDF"},{"fiscal_year":"2017","kind":"annual","cash_date":"2018-06-15","gross_per_share":"10.999","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2018-06-08/1205044357.PDF"},{"fiscal_year":"2018","kind":"annual","cash_date":"2019-06-28","gross_per_share":"14.539","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2019-06-22/1206379388.PDF"},{"fiscal_year":"2019","kind":"annual","cash_date":"2020-06-24","gross_per_share":"17.025","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2020-06-18/1207935404.PDF"},{"fiscal_year":"2020","kind":"annual","cash_date":"2021-06-25","gross_per_share":"19.293","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2021-06-21/1210293974.PDF"},{"fiscal_year":"2021","kind":"annual","cash_date":"2022-06-30","gross_per_share":"21.675","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2022-06-24/1213805064.PDF"},{"fiscal_year":"2022","kind":"special","cash_date":"2022-12-27","gross_per_share":"21.910","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2022-12-21/1215407396.PDF"},{"fiscal_year":"2022","kind":"annual","cash_date":"2023-06-30","gross_per_share":"25.911","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2023-06-26/1217133037.PDF"},{"fiscal_year":"2023","kind":"special","cash_date":"2023-12-20","gross_per_share":"19.106","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2023-12-14/1218606528.PDF"},{"fiscal_year":"2023","kind":"annual","cash_date":"2024-06-19","gross_per_share":"30.876","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2024-06-12/1220324741.PDF"},{"fiscal_year":"2024","kind":"interim","cash_date":"2024-12-20","gross_per_share":"23.882","eligible_shares":"1256197800","source":"https://static.cninfo.com.cn/finalpage/2024-12-14/1222015210.PDF"},{"fiscal_year":"2024","kind":"proposed","cash_date":"","gross_per_share":"27.624","eligible_shares":"1255115100","source":"https://static.cninfo.com.cn/finalpage/2025-04-03/1222993902.PDF"}]}</script>
+<script>
+const byId = id => document.getElementById(id)
+const {annual, peers, dividends} = JSON.parse(byId('data-json').textContent)
+const fmt = (x, digits = 2) => Number(x).toLocaleString('en-US', {minimumFractionDigits: digits, maximumFractionDigits: digits})
+const yi = value => value / 1e8
+const pdf = annual.at(-1).annual_report
+document.querySelectorAll('[data-p]').forEach(a => a.href = pdf + '#page=' + a.dataset.p)
+function table(id, headers, rows) {
+  const t = document.createElement('table')
+  const add = (parent, tag, cells) => {
+    const tr = parent.insertRow()
+    cells.forEach(value => {
+      const cell = document.createElement(tag)
+      cell.append(value)
+      tr.append(cell)
+    })
+  }
+  add(t.createTHead(), 'th', headers)
+  const body = t.createTBody()
+  rows.forEach(row => add(body, 'td', row))
+  byId(id).replaceChildren(t)
+}
+function link(text, url) {
+  const a = document.createElement('a')
+  a.textContent = text
+  a.href = url
+  return a
+}
+function chart(id, series) {
+  const max = Math.max(...series.flat()) * 1.05
+  series.forEach((pair, i) => {
+    const group = document.createElement('div')
+    group.className = 'pair'
+    group.title = annual[i].year + ' · ' + pair.map(x => fmt(x)).join(' / ')
+    pair.forEach(x => {
+      const bar = document.createElement('i')
+      bar.style.height = x / max * 100 + '%'
+      group.append(bar)
+    })
+    const label = document.createElement('span')
+    label.textContent = annual[i].year.slice(2)
+    group.append(label)
+    byId(id).append(group)
+  })
+}
+chart('sales', annual.map(a => [yi(a.revenue_cny), a.direct_liquor_revenue_10k_cny / 1e4]))
+chart('flows', annual.map(a => [yi(a.operating_cash_cny), yi(a.attributable_profit_cny)]))
+table('peers', ['年度','茅台','五粮液','泸州老窖','山西汾酒','洋河'], peers.map(row => ['year','600519','000858','000568','600809','002304'].map(k => row[k])))
+const previous = annual.at(-2), latest = annual.at(-1)
+function bridge(title, old, now) {return [title, fmt(old), fmt(now), fmt(now - old)]}
+function other(a, sales) {return yi(a.operating_cash_cny - a.net_deposit_inflow_cny - sales)}
+const salesOld = 163699909417.62, salesNew = 182645203339.89
+table('bridge',['项目 · 亿元','2023','2024','同比贡献'],[
+  bridge('销售及劳务收款',yi(salesOld),yi(salesNew)),
+  bridge('客户存款和同业存放净增加',yi(previous.net_deposit_inflow_cny),yi(latest.net_deposit_inflow_cny)),
+  bridge('其他经营项目合计',other(previous,salesOld),other(latest,salesNew)),
+  bridge('经营现金净额',yi(previous.operating_cash_cny),yi(latest.operating_cash_cny))
+])
+const distribution = a => dividends.filter(d => d.fiscal_year === a.year).reduce((sum,d) => sum+d.gross_per_share*d.eligible_shares,0)
+table('payouts',['所属','类别','税前元/股','亿元','发放日'], dividends.map(d => [
+  link(d.fiscal_year,d.source),({annual:'年度',special:'特别',interim:'中期',proposed:'年度预案'})[d.kind],
+  d.gross_per_share,fmt(yi(d.gross_per_share*d.eligible_shares)),d.cash_date || '待定'
+]))
+table('annual',['年度','营业收入','直销','归母利润','EPS','ROE %','经营现金','购建','两者差','存款净入','归母权益','存货','支付率 %','行业量'], annual.map(a => [
+  link(a.year,a.annual_report),fmt(yi(a.revenue_cny)),fmt(a.direct_liquor_revenue_10k_cny/1e4),fmt(yi(a.attributable_profit_cny)),
+  a.eps_cny,a.weighted_roe_pct,fmt(yi(a.operating_cash_cny)),fmt(yi(a.long_asset_purchases_cny)),fmt(yi(a.operating_cash_cny-a.long_asset_purchases_cny)),
+  fmt(yi(a.net_deposit_inflow_cny)),fmt(yi(a.parent_equity_cny)),fmt(yi(a.inventory_cny)),
+  fmt(distribution(a)/a.attributable_profit_cny*100),link(a.industry_output_10k_kl,a.industry_source)
+]))
+const items = [
+ ['货币资金与拆出资金',59295822956.89+127187293298.17,1],
+ ['存货',+latest.inventory_cny,.75],
+ ['固定资产与在建工程',21871446747.14+2149619937.05,.5],
+ ['递延所得税资产',5520006868.83,0],
+ ['其他非流动金融资产',4028978995.56,0]]
+const total = 298944579918.70
+items.push(['其余资产',total-items.reduce((s,a)=>s+a[1],0),1],['扣全部负债',-56933264798.10,1],['扣少数股东权益',-8905330721.13,1])
+const net = items.reduce((s,a)=>s+a[1]*a[2],0)
+table('assetsTable',['2024 年末 · 亿元','账面','压力情景'],[...items.map(([k,x,w])=>[k,fmt(yi(x)),fmt(yi(x*w))]),['归母普通股净额',fmt(yi(latest.parent_equity_cny)),fmt(yi(net))]])
+const controls = ['base','growth','payout','rate'].map(byId)
+const quote = 1568.88
+function update(){
+  const [e,g,d,r] = controls.map((el,i)=>el.valueAsNumber/(i === 0 ? 1:100))
+  byId('b').value = fmt(e)+' 元'
+  for (const [id,val] of [['g',g],['d',d],['r',r]]) byId(id).value = fmt(val*100,1)+'%'
+  const pending = +dividends.find(x => x.kind === 'proposed').gross_per_share
+  function flows(growth) {
+    const rows = [[.25,pending]]
+    for(let i=1;i<=10;i++) rows.push([i,e*d*(1+growth)**i])
+    rows.push([10,rows[10][1]*1.02/(r-.02)])
+    return rows.map(([t,amount])=>[t,amount,amount/(1+r)**t])
+  }
+  const sum = rows=>rows.reduce((s,row)=>s+row[2],0)
+  const schedule = flows(g), value = sum(schedule)
+  let lo=-.99,hi=1
+  for(let i=0;i<56;i++){
+    const mid=(lo+hi)/2
+    if(sum(flows(mid))>quote) hi=mid
+    else lo=mid
+  }
+  byId('pv').textContent=fmt(value)
+  byId('diff').textContent='比当时报价 '+fmt(quote)+' 元'+(value>=quote?'高 ':'低 ')+fmt(Math.abs(value/quote-1)*100,1)+'%。'
+  byId('needed').textContent=fmt(hi*100)+'%'
+  byId('last').textContent='对应第十年每股盈利 '+fmt(e*(1+hi)**10)+' 元。'
+  byId('tail').textContent='在你选择的增速下，终值贡献了 '+fmt(schedule.at(-1)[2]/value*100,1)+'% 的现值。'
+  table('schedule',['现金时点','税前元/股','现值'],schedule.map(([t,amt,pv],i)=>[i===11?'第十年末剩余价值':i===0?'0.25 年 · 预案':'第 '+t+' 年',fmt(amt),fmt(pv)]))
+}
+controls.forEach(c=>c.addEventListener('input',update))
+byId('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);update()}
+update()
+</script>
+</body>
+</html>

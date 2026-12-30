@@ -1,0 +1,30 @@
+name: 使用体验 · Feedback
+description: 看过案例或实际使用过都欢迎。请勿公开持仓、密钥或未公开资料。
+title: "[体验] "
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 你试到了哪一步？
+      options:
+        - 只看了公开案例
+        - 试过安装，没能用起来
+        - 用自己的问题试了一次
+        - 已经用过多次
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: 你原本想解决什么？哪一步最有用，或在哪里卡住了？
+      description: 一句话就可以。请隐去个人信息、精确仓位、账号和交易细节。
+    validations:
+      required: true
+  - type: textarea
+    id: again
+    attributes:
+      label: 下一家公司你还会用吗？为什么？
+  - type: input
+    id: host
+    attributes:
+      label: 使用的助手和模型（可选）

@@ -1,0 +1,6 @@
+interface:
+  display_name: "EvoValueSkill"
+  short_description: "从年报追到每股所得，独立估值、核实反证、记录分歧与复盘"
+  icon_large: "./assets/mark.svg"
+  brand_color: "#116D59"
+  default_prompt: "用 $evo-value-skill 从原件和同行证据出发研究这家企业，给出最强反证和改判条件。"

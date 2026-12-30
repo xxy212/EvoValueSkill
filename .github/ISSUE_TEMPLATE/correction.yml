@@ -1,0 +1,19 @@
+name: 纠错 · Correction
+description: 反馈数字、出处、推理、授权边界或工具错误。
+title: "[纠错] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪条结论、哪一项数字或哪个行为需要改？
+      description: 可附脱敏后的最小复现。不要上传私人底稿、密钥或身份证明。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 你认为应该怎样改？有什么可供复核的证据或公开出处？
+  - type: input
+    id: version
+    attributes:
+      label: Skill 版本或案例的日期
