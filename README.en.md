@@ -1,6 +1,6 @@
 ![EvoValueSkill — Understand the business. Think independently.](assets/cover.png)
 
-[中文](README.md) · [Interactive case](https://xxy212.github.io/EvoValueSkill/) · [Download](https://github.com/xxy212/EvoValueSkill/releases/latest) · [skills.sh](https://www.skills.sh/xxy212/evovalueskill/evo-value-skill) · [Discussions](https://github.com/xxy212/EvoValueSkill/discussions)
+[中文](README.md) · [Interactive case](https://xxy212.github.io/EvoValueSkill/) · [Download](https://github.com/xxy212/EvoValueSkill/releases/latest) · [SkillHub](https://skillhub.cn/skills/user_5d047158/evo-value-skill) · [skills.sh](https://www.skills.sh/xxy212/evovalueskill/evo-value-skill) · [Discussions](https://github.com/xxy212/EvoValueSkill/discussions)
 
 **EvoValueSkill** is an open Agent Skill for people who read financial statements and want an independent second opinion. Ask your assistant to trace the cash behind a reported profit, challenge an investment thesis, or revisit a disagreement after the next filing.
 

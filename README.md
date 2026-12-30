@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://xxy212.github.io/EvoValueSkill/">打开交互案例</a>　·　
   <a href="#安装">安装</a>　·　
+  <a href="https://skillhub.cn/skills/user_5d047158/evo-value-skill">腾讯 SkillHub</a>　·　
   <a href="https://www.skills.sh/xxy212/evovalueskill/evo-value-skill">skills.sh</a>　·　
   <a href="https://github.com/xxy212/EvoValueSkill/discussions">讨论区</a>　·　
   <a href="README.en.md">English</a>
@@ -38,7 +39,7 @@
 
 ## 安装
 
-将下面这句话交给能安装 Skill 的助手即可。先审阅[技能入口](skills/evo-value-skill/SKILL.md)和附带脚本。
+可以在[腾讯 SkillHub](https://skillhub.cn/skills/user_5d047158/evo-value-skill) 安装并留言，或把下面这句话交给能安装 Skill 的助手。先审阅[技能入口](skills/evo-value-skill/SKILL.md)和附带脚本。
 
 > 请从 https://github.com/xxy212/EvoValueSkill 安装 skills/evo-value-skill 这个技能，放在当前项目的技能目录里。
 
